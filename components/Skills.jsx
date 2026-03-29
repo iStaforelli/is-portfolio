@@ -1,12 +1,12 @@
-import { SiPython } from "react-icons/si";
-import { TbChartBar, TbTable, TbFileSpreadsheet, TbBolt } from "react-icons/tb";
 import AnimatedSection from "@/components/AnimatedSection";
+import { SiPython, SiPostgresql } from "react-icons/si";
+import { TbFileSpreadsheet, TbBolt, TbChartBar } from "react-icons/tb";
 
 const dataSkills = [
-  { name: "Python", icon: <SiPython size={40} /> },
-  { name: "SQL", icon: <TbTable size={40} /> },
-  { name: "Excel", icon: <TbFileSpreadsheet size={40} /> },
-  { name: "Power BI", icon: <TbChartBar size={40} /> },
+  { name: "Python", icon: <SiPython size={40} color="#3776AB" /> },
+  { name: "SQL", icon: <SiPostgresql size={40} color="#336791" /> },
+  { name: "Excel", icon: <TbFileSpreadsheet size={40} color="#217346" /> },
+  { name: "Power BI", icon: <TbChartBar size={40} color="#F2C811" /> },
 ];
 
 const energySkills = [
@@ -16,8 +16,8 @@ const energySkills = [
 
 export default function Skills() {
   return (
-    <section id="skills" className="py-24 px-15">
-      <AnimatedSection className="max-w-6xl mx-auto flex flex-col gap-16">
+    <section id="skills" className="py-34 px-15">
+      <AnimatedSection className="max-w-7xl mx-auto flex flex-col gap-16">
 
         {/* Título */}
         <div className="flex flex-col gap-2">
@@ -40,7 +40,7 @@ export default function Skills() {
                 key={skill.name}
                 className="bg-card border border-border rounded-2xl p-6 flex flex-col items-center gap-4 hover:border-[#00ff99] transition-colors"
               >
-                <span className="text-[#00ff99]">{skill.icon}</span>
+                <span>{skill.icon}</span>
                 <p className="text-sm text-foreground font-medium">{skill.name}</p>
               </div>
             ))}

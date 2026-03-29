@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 
 const navLinks = [
+  { name: "Inicio", href: "#" },
   { name: "Sobre mí", href: "#about" },
   { name: "Habilidades", href: "#skills" },
   { name: "Proyectos", href: "#projects" },
@@ -11,7 +12,7 @@ const navLinks = [
 ];
 
 export default function Navbar() {
-  const [active, setActive] = useState("");
+  const [active, setActive] = useState("#");
 
   useEffect(() => {
     const handleScroll = () => {
@@ -38,7 +39,7 @@ export default function Navbar() {
 
   return (
     <header className="fixed top-0 left-0 w-full z-50 bg-background/80 backdrop-blur-sm border-b border-border">
-      <div className="max-w-6xl mx-auto px-15 h-16 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-0 h-16 flex items-center justify-between">
 
         {/* Logo */}
         <Link href="/" className="text-foreground font-bold text-lg">

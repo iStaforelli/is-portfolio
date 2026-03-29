@@ -16,7 +16,7 @@ const projects = [
 export default function Projects() {
   return (
     <section id="projects" className="py-24 px-15">
-      <AnimatedSection className="max-w-6xl mx-auto flex flex-col gap-12">
+      <AnimatedSection className="max-w-7xl mx-auto flex flex-col gap-12">
 
         {/* Título */}
         <div className="flex flex-col gap-2">
